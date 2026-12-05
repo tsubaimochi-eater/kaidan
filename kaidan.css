@@ -324,6 +324,7 @@ button {
 
 .footer-map {
     margin: 0;
+     padding: 30px;
     
     display: flex;
     align-items: center;
@@ -335,6 +336,7 @@ button {
 }
 .footer-mapinfo {
     width: 40%;
+     padding-left: 30px;
     
 }
 .footer-maplogo {
